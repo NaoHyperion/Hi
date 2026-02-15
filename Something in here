@@ -1,1 +1,30 @@
-Something
+# Make Language Menu
+def translate():
+    
+    print("1. English")
+    print("2. Italian")
+    print("3. Spanish")
+    print("4. German")
+    print("5. End the program")
+    print("Enter your selection!")
+
+    select = int(input("Select a language and I will say Good Morning: "))
+
+
+
+    if select == 1:
+        print("Good Morning")
+    elif select == 2:
+        print("Bunogiorno")
+    elif select == 3:
+        print("Buenos dias")
+    elif select == 4:
+        print("Guten Morgen")
+    elif select == 5:
+        exit()
+
+    while select < 1 or select > 5:
+        print("That is an invalid option please try again")
+        translate()
+translate()
+
